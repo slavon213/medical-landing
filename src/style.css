@@ -1,21 +1,30 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&display=swap');
 @import "tailwindcss";
 
 
 @theme {
-  --font-noto: "Noto Sans", sans-serif;
+  --font-plex: "IBM Plex Sans", sans-serif;
+  --color-main: #E1EEFF;
+  --color-main-blue: #0360D9;
+  --color-blue-light: #E6F5FC;
+  --color-blue-dark: #0D2B46;
+  --color-blue-darker: #163048;
+  --color-dark: #2E2E2E;
+  --color-darker: #021526;
+  --color-yellow-star: #F5BF00;
+
 }
 
 
 @layer base {
   body{
-    @apply h-screen bg-slate-300;
+    @apply h-screen bg-main font-plex;
   }
 }
 
 
 @layer components {
   .wrapper {
-    @apply max-w-5xl;
+    @apply max-w-[1440px] mx-auto ;
   }
 }
