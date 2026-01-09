@@ -12,7 +12,9 @@
     --color-darker: #021526;
     --color-yellow-star: #f5bf00;
 }
-
+/* * {
+    border: 1px solid rgba(255, 0, 0, 0.336);
+} */
 @layer base {
     body {
         @apply h-screen bg-main font-plex;
@@ -56,13 +58,84 @@
     /* .nav-active {
       @apply text-main-blue font-medium decoration-2 underline underline-offset-8; 
     } */
+
+    .user-choice {
+        /* @apply ; */
+
+        @apply max-w-[50%];
+        h2 {
+            @apply text-[64px] text-darker font-bold;
+
+            span {
+                @apply text-main-blue relative;
+            }
+
+            span::before {
+                @apply absolute content-[''] inline-block bg-[url('curve.svg')] bg-contain bg-no-repeat w-full h-full top-[calc(100%-10px)];
+            }
+        }
+
+        p {
+            @apply text-blue-darker mb-[85px];
+        }
+
+        .form-wrapper {
+            @apply bg-white rounded-[50px] mb-[104px] p-2.5  pl-[35px] flex items-center justify-between;
+
+            form {
+                @apply flex w-full h-full items-center justify-between;
+            }
+
+            svg {
+                @apply size-4;
+            }
+
+            .dropdown {
+                @apply flex items-center justify-between flex-col  relative;
+
+                button {
+                    @apply flex w-full items-center gap-2.5 cursor-pointer py-2 px-4  rounded-lg
+                    hover:ring-1 hover:ring-main-blue/50;
+                }
+
+                ul {
+                    @apply bg-white flex flex-col absolute top-full w-full mt-1 backdrop-blur-lg rounded-lg hover:ring-1 hover:ring-main-blue/50;
+                    li {
+                        @apply pl-2 hover:nav-active cursor-pointer;
+                    }
+                }
+            }
+
+            .lookup {
+                @apply p-5 size-14 bg-main-blue rounded-full flex-center cursor-pointer;
+            }
+        }
+    }
+    .statistic {
+        @apply bg-main-blue text-white -mx-30 px-30 py-4;
+
+        ul {
+            @apply flex items-center gap-[91px];
+
+            li {
+                @apply flex flex-col;
+
+                span {
+                    @apply  text-[64px] font-bold;
+                }
+            }
+        }
+    }
 }
 
 @utility nav-active {
-    @apply text-main-blue font-medium decoration-2 underline underline-offset-8;
+    @apply text-main-blue font-medium decoration-2 underline underline-offset-8 transition-all duration-300;
 }
 
-@utility
-profile-active {
+@utility profile-active {
     @apply bg-main-blue text-white;
+}
+
+@utility flex-center {
+    @apply flex items-center justify-center;
 }
