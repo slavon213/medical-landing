@@ -21,8 +21,10 @@
                 </nav>
                 <div class="profile"><button id="login">Log in</button><button id="signup">Sign up</button></div>
             </header>
-            <main>
-                <section class="main">
+        </div>
+        <main>
+            <section class="main">
+                <div class="wrapper">
                     <div class="user-choice">
                         <h2>Find & Search Your<br /><span>Favourite</span> Doctor</h2>
                         <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet faucibus.</p>
@@ -70,20 +72,28 @@
                             </form>
                         </div>
                     </div>
-                    <div class="statistic">
+                </div>
+                <div class="statistic">
+                    <div class="wrapper">
                         <ul>
                             <li><span>24/7</span>Online Support</li>
                             <li><span>100+</span>Doctors</li>
                             <li><span>1M</span>Active Patients</li>
                         </ul>
-                        <img src="/doctor.png" alt="Photo current doctor" class="doctor">
-                       
+                        <img src="/doctor.png" alt="Photo current doctor" class="doctor" />
                     </div>
-                </section>
-                <section class="specialists">
+                </div>
+            </section>
+            <section class="specialists">
+                <div class="wrapper">
                     <h2>Our Consulting Specialists</h2>
                     <div class="features">
                         <div class="feature">
+                            <div class="icon">
+                                <svg class="feature-icon">
+                                    <use xlink:href="features.svg#covid"></use>
+                                </svg>
+                            </div>
                             <h5>Covid-19 Test</h5>
                             <p>
                                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet
@@ -91,6 +101,11 @@
                             </p>
                         </div>
                         <div class="feature">
+                            <div class="icon">
+                                <svg class="feature-icon">
+                                    <use xlink:href="features.svg#lungs"></use>
+                                </svg>
+                            </div>
                             <h5>Heart Lungs</h5>
                             <p>
                                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet
@@ -98,6 +113,11 @@
                             </p>
                         </div>
                         <div class="feature">
+                            <div class="icon">
+                                <svg class="feature-icon">
+                                    <use xlink:href="features.svg#suppliment"></use>
+                                </svg>
+                            </div>
                             <h5>Suppliment</h5>
                             <p>
                                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet
@@ -105,6 +125,11 @@
                             </p>
                         </div>
                         <div class="feature">
+                            <div class="icon">
+                                <svg class="feature-icon">
+                                    <use xlink:href="features.svg#mental"></use>
+                                </svg>
+                            </div>
                             <h5>Mental Health</h5>
                             <p>
                                 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sem velit viverra amet
@@ -112,26 +137,27 @@
                             </p>
                         </div>
                     </div>
-                </section>
-                <section class="choose">
-                    <div class="choose-image"></div>
-                    <div>
-                        <h2>Why You Choose Us?</h2>
-                        <ul>
-                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
-                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
-                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
-                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
-                            <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
-                        </ul>
-                        <a href="#">Learn More</a>
-                    </div>
-                </section>
-                <section class="members"></section>
-                <section class="health"></section>
-                <section class="subscribe"></section>
-            </main>
-            <!-- <footer>
+                </div>
+            </section>
+            <section class="choose">
+                <div class="choose-image"></div>
+                <div>
+                    <h2>Why You Choose Us?</h2>
+                    <ul>
+                        <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                        <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                        <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                        <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                        <li>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+                    </ul>
+                    <a href="#">Learn More</a>
+                </div>
+            </section>
+            <section class="members"></section>
+            <section class="health"></section>
+            <section class="subscribe"></section>
+        </main>
+        <!-- <footer>
               <div class="footer-container">
                   <div class="footer-column">
                       <h4>E-sheba</h4>
@@ -163,7 +189,6 @@
                 <p>&copy;2022 All Right Reserved</p>
               </div>
           </footer> -->
-        </div>
 
         <script type="module" src="/src/main.js"></script>
     </body>
