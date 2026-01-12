@@ -9,6 +9,7 @@
     --color-blue-light: #e6f5fc;
     --color-blue-dark: #0d2b46;
     --color-blue-darker: #163048;
+    --color-blue-icon: #1379b1;
     --color-dark: #2e2e2e;
     --color-darker: #021526;
     --color-yellow-star: #f5bf00;
@@ -31,6 +32,13 @@
                     @apply cursor-pointer hover:nav-active;
                 }
             }
+        }
+    }
+
+    section {
+        @apply py-[150px];
+        h3 {
+            @apply text-5xl font-bold text-dark ;
         }
     }
 }
@@ -57,13 +65,13 @@
     }
 
     .main {
-        @apply relative;
+        @apply relative py-0;
 
         .doctor {
-            @apply absolute bottom-0 right-0;
+            @apply absolute bottom-0 left-[57%];
         }
     }
-    
+
     .user-choice {
         /* @apply ; */
 
@@ -117,16 +125,12 @@
         }
     }
     .statistic {
-        @apply  text-white  py-4 relative ;
+        @apply text-white  py-4 relative bg-main-blue w-full;
 
-   
-
-    &::before {
-        @apply absolute content-[''] inset-y-0 bg-main-blue -z-2 w-screen left-1/2 -translate-x-1/2;
-    }
-    &::after {
-        @apply absolute content-[''] bottom-full bg-[url('/ellipse.svg')] bg-no-repeat w-[800px] h-[400px] right-0 translate-y-[10%] translate-x-30 -z-30;
-    }
+        &::after {
+            @apply absolute content-[''] bottom-full bg-[url('/ellipse.svg')] bg-no-repeat w-[800px] h-[400px] right-0
+             -z-30;
+        }
 
         ul {
             @apply flex items-center gap-[91px];
@@ -139,10 +143,74 @@
                 }
             }
         }
-
-       
     }
 
+    .specialists {
+        @apply py-[150px] bg-white;
+
+        h2 {
+            @apply text-5xl text-dark font-bold mb-[40px];
+        }
+
+        .features {
+            @apply grid grid-cols-4 gap-5;
+        }
+
+        .feature {
+            @apply py-10 px-7 border rounded-[20px] transition-colors cursor-pointer;
+
+            h5 {
+                @apply text-2xl font-bold text-darker;
+            }
+            p {
+                @apply text-blue-darker;
+            }
+
+            .icon {
+                @apply size-[92px] bg-blue-light rounded-full flex items-center justify-center;
+
+                svg {
+                    @apply size-[45px]  text-main-blue;
+                }
+            }
+        }
+
+        .feature:hover {
+            @apply bg-main-blue text-white;
+
+            h5,
+            p {
+                @apply text-white;
+            }
+            svg {
+                @apply text-blue-icon;
+            }
+        }
+    }
+
+    .choose  {
+        @apply grid grid-cols-2;
+
+        .why-us{
+            @apply flex flex-col justify-between;
+
+            ul li {
+                @apply flex items-center  relative pl-8;
+            }
+
+            ul li::before {
+                @apply content-['']  absolute block size-4 left-0 bg-[url("/check-mark.svg")] bg-no-repeat bg-contain;
+            }
+
+            a {
+                @apply text-main-blue font-medium relative inline-flex items-center ;
+            }
+
+            a::after {
+                @apply absolute content-[''] block  size-3 bg-no-repeat bg-contain bg-[url('/arrow-right.svg')] ml-2;
+            }
+        }
+    }
 }
 
 @utility nav-active {
