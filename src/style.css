@@ -9,7 +9,7 @@
     --color-blue-light: #e6f5fc;
     --color-blue-dark: #0d2b46;
     --color-blue-darker: #163048;
-    --color-blue-icon: #1379b1;
+    --color-blue-icon: #1379B1;
     --color-dark: #2e2e2e;
     --color-darker: #021526;
     --color-yellow-star: #f5bf00;
@@ -68,7 +68,11 @@
         @apply relative py-0;
 
         .doctor {
+<<<<<<< HEAD
             @apply absolute bottom-0 left-[57%];
+=======
+            @apply absolute bottom-0 left-[57%] ;
+>>>>>>> 62ba662689fadf8cbd0b8483325b47d1488885c8
         }
     }
 
@@ -108,7 +112,7 @@
 
                 button {
                     @apply flex w-full items-center gap-2.5 cursor-pointer py-2 px-4  rounded-lg
-                    hover:ring-1 hover:ring-main-blue/50;
+                    hover:ring-1 hover:ring-main-blue/50 ;
                 }
 
                 ul {
@@ -125,12 +129,25 @@
         }
     }
     .statistic {
+<<<<<<< HEAD
         @apply text-white  py-4 relative bg-main-blue w-full;
 
         &::after {
             @apply absolute content-[''] bottom-full bg-[url('/ellipse.svg')] bg-no-repeat w-[800px] h-[400px] right-0
              -z-30;
         }
+=======
+        @apply  text-white  py-4 relative bg-main-blue w-full;
+
+   
+
+    /* &::before {
+        @apply absolute content-[''] inset-y-0 bg-main-blue -z-2 w-screen left-1/2 -translate-x-1/2;
+    } */
+    &::after {
+        @apply absolute content-[''] bottom-full bg-[url('/ellipse.svg')] bg-no-repeat w-[800px] h-[400px] left-[47%] -z-30;
+    }
+>>>>>>> 62ba662689fadf8cbd0b8483325b47d1488885c8
 
         ul {
             @apply flex items-center gap-[91px];
@@ -145,10 +162,17 @@
         }
     }
 
+<<<<<<< HEAD
     .specialists {
         @apply py-[150px] bg-white;
 
         h2 {
+=======
+    .specialists{
+        @apply  py-[150px] bg-white;
+
+        h2{
+>>>>>>> 62ba662689fadf8cbd0b8483325b47d1488885c8
             @apply text-5xl text-dark font-bold mb-[40px];
         }
 
@@ -159,11 +183,19 @@
         .feature {
             @apply py-10 px-7 border rounded-[20px] transition-colors cursor-pointer;
 
+<<<<<<< HEAD
             h5 {
                 @apply text-2xl font-bold text-darker;
             }
             p {
                 @apply text-blue-darker;
+=======
+            h5{
+                @apply text-2xl font-bold text-darker;
+            }
+            p{
+                @apply  text-blue-darker;
+>>>>>>> 62ba662689fadf8cbd0b8483325b47d1488885c8
             }
 
             .icon {
@@ -172,6 +204,7 @@
                 svg {
                     @apply size-[45px]  text-main-blue;
                 }
+<<<<<<< HEAD
             }
         }
 
@@ -211,6 +244,34 @@
             }
         }
     }
+=======
+            
+            }
+
+
+            /* .feature-icon {
+                @apply size-[45px];
+            } */
+
+
+        }
+
+        .feature:hover {
+             @apply bg-main-blue text-white;
+
+             h5, p {
+                @apply text-white;
+             }
+             svg {
+                @apply text-blue-icon
+             }
+        }
+
+        
+
+    }
+
+>>>>>>> 62ba662689fadf8cbd0b8483325b47d1488885c8
 }
 
 @utility nav-active {
